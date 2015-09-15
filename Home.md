@@ -1,14 +1,14 @@
-### ****Welcome to the learning-java wiki!
-                 ### Question no :1  what is object?
+# ### ****Welcome to the learning-java wiki!
+                 # ### Question no :1  what is object?
 
 
-Definition: An object is a software bundle of variables and related methods.
+**Definition: An object is a software bundle of variables and related methods.**
 
-  Object - Objects have states and behaviors.
- Example: A dog has states - color, name, breed as well as behaviors -wagging, barking, eating.
-          An object is an instance of a class.
-	If you compare the software object with a real world object, they have very similar characteristics.	Software objects also have a state and behavior. A software object's state is stored in fields and ehavior is shown via methods.
-	So in software development, methods operate on the internal state of an object and the object-to-object communication is done via methods.
+  **Object - Objects have states and behaviors.**
+ **Example: A dog has states - color, name, breed as well as behaviors -wagging, barking, eating.**
+          **An object is an instance of a class.**
+	**If you compare the software object with a real world object, they have very similar characteristics.	Software objects also have a state and behavior. A software object's state is stored in fields and ehavior is shown via methods.**
+	**So in software development, methods operate on the internal state of an object and the object-to-object communication is done via methods.**
 
                Question no:2 What Is a Class?
 
