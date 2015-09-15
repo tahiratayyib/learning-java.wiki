@@ -15,7 +15,9 @@ Definition: An object is a software bundle of variables and related methods.
 
 •	Class - A class can be defined as a template/blue print that describes the behaviors/states that object of its type support.
 Example:
-	public class Dog{
+	
+      public class Dog{
+
 	   String breed;
 	   int ageC
 	   String color;
