@@ -15,20 +15,19 @@ Definition: An object is a software bundle of variables and related methods.
 
 •	Class - A class can be defined as a template/blue print that describes the behaviors/states that object of its type support.
 Example:
-•	public class Dog{
-•	   String breed;
-•	   int ageC
-•	   String color;
-•	
-•	   void barking(){
-•	   }
-•	   
-•	   void hungry(){
-•	   }
-•	   
-•	   void sleeping(){
-•	   }
-•	}
+	public class Dog{
+	   String breed;
+	   int ageC
+	   String color;
+		   void barking(){
+	   }
+	   
+	   void hungry(){
+	   }
+	   
+	   void sleeping(){
+	   }
+	}
 A class can contain any of the following variable types.
 •	Local variables: Variables defined inside methods, constructors or blocks are called local variables. The variable will be declared and initialized within the method and the variable will be destroyed when the method has completed.
 •	Instance variables: Instance variables are variables within a class but outside any method. These variables are initialized when the class is instantiated. Instance variables can be accessed from inside any method, constructor or blocks of that particular class.
