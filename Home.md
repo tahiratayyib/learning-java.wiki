@@ -4,16 +4,15 @@
 
 Definition: An object is a software bundle of variables and related methods.
 
-• Object - Objects have states and behaviors.
+  Object - Objects have states and behaviors.
  Example: A dog has states - color, name, breed as well as behaviors -wagging, barking, eating.
           An object is an instance of a class.
-•	If you compare the software object with a real world object, they have very similar characteristics.
-•	Software objects also have a state and behavior. A software object's state is stored in fields and behavior is shown via methods.
-•	So in software development, methods operate on the internal state of an object and the object-to-object communication is done via methods.
+	If you compare the software object with a real world object, they have very similar characteristics.	Software objects also have a state and behavior. A software object's state is stored in fields and ehavior is shown via methods.
+	So in software development, methods operate on the internal state of an object and the object-to-object communication is done via methods.
 
                Question no:2 What Is a Class?
 
-•	Class - A class can be defined as a template/blue print that describes the behaviors/states that object of its type support.
+	Class - A class can be defined as a template/blue print that describes the behaviors/states that object of its type support.
     Example:
 	
       public class Dog{
@@ -31,9 +30,9 @@ Definition: An object is a software bundle of variables and related methods.
 	   }
 	}
 A class can contain any of the following variable types.
-•	Local variables: Variables defined inside methods, constructors or blocks are called local variables. The variable will be declared and initialized within the method and the variable will be destroyed when the method has completed.
-•	Instance variables: Instance variables are variables within a class but outside any method. These variables are initialized when the class is instantiated. Instance variables can be accessed from inside any method, constructor or blocks of that particular class.
-•	Class variables: Class variables are variables declared with in a class, outside any method, with the static keyword.
+	Local variables: Variables defined inside methods, constructors or blocks are called local variables. The variable will be declared and initialized within the method and the variable will be destroyed when the method has completed.
+	Instance variables: Instance variables are variables within a class but outside any method. These variables are initialized when the class is instantiated. Instance variables can be accessed from inside any method, constructor or blocks of that particular class.
+	Class variables: Class variables are variables declared with in a class, outside any method, with the static keyword.
 
 Question no :3 Difference between class and object?
 
