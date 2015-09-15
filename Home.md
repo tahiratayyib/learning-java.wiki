@@ -5,7 +5,9 @@
              Definition: An object is a software bundle of variables and related methods.
 
   Object - Objects have states and behaviors.
-    Example: A dog has states - color, name, breed as well as behaviors -wagging, barking, eating.
+               
+
+                             Example: A dog has states - color, name, breed as well as behaviors -wagging, barking, eating.
           An object is an instance of a class.
 
 	If you compare the software object with a real world object, they have very similar characteristics.	Software objects also have a state and behavior. A software object's state is stored in fields and ehavior is shown via methods.
