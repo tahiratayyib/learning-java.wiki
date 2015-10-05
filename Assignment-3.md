@@ -48,3 +48,19 @@ The class Math contains methods for performing basic numeric operations such as 
 **java.sql**
 
 Provides the API for accessing and processing data stored in a data source (usually a relational database) using the Java programming language.
+
+## What is garbage collector?
+
+The garbage collector is a program which runs on the Java Virtual Machine which gets rid of objects which are not being used by a Java application anymore. It is a form of automatic memory management.
+
+When a typical Java application is running, it is creating new objects, such as Strings and Files, but after a certain time, those objects are not used anymore. For example, take a look at the following code:
+
+for (File f : files)
+
+ {
+
+    String s = f.getName();
+
+}
+
+In the above code, the String s is being created on each iteration of the for loop. This means that in every iteration, a little bit of memory is being allocated to make a String object.
