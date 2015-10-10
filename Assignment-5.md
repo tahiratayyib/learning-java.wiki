@@ -1,5 +1,5 @@
 ## What is string?
- In java, string is an immutable object which means it is constant and can cannot be changed once it has been created. In string  perform eunction such as char charAt ,int compareTo,length(),replace(),replace All() etc.
+ In java, string is an immutable object which means it is constant and can cannot be changed once it has been created. In string  perform function such as char charAt ,int compareTo,length(),replace(),replace All() etc.
 
 ## Method in string
 
