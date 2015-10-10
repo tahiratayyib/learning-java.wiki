@@ -1,50 +1,50 @@
-## string
+## What is string?
  In java, string is an immutable object which means it is constant and can cannot be changed once it has been created. In string  perform eunction such as char charAt ,int compareTo,length(),replace(),replace All() etc.
 
 ## Method in string
 
-String trim()
+### String trim()
 
 Returns a copy of the string, with leading and trailing whitespace omitted.
 
-String toUpperCase()
+###  String toUpperCase()
 
 Converts all of the characters in this String to upper case using the rules of the default locale.
 
-string toLowerCase()
+### string toLowerCase()
 
 Converts all of the characters in this String to lower case using the rules of the default locale.
 
 
-startsWith()
+### ## startsWith()
 
 This  method checks if this string starts with given prefix. It returns true if this string starts with given prefix else returns false.
 
-endsWith():
+### endsWith():
 
 This method checks if this string ends with given suffix. It returns true if this string ends with given suffix else returns false.
 
-equals():
+### equals():
 
 This  method compares the two given string. If any character is not matched, it returns false. If all characters are matched, it returns true.
 
-charAt():
+### charAt():
 
 This method returns a char value at the given index number. The index number starts from 0.
 
--8)compareTo():
+### compareTo():
 
 This method compares the given string with current string. If first string is greater than second string, it returns positive number.If first string is less than second string, it returns negative number and if first string is equal to second string, it returns 0.
 
-concat():
+### concat():
 
 This  method combines the two string .
 
-replace():
+### replace():
 
 This method returns a string replacing all the old character to new character.
 
-length():
+### length():
 
 This  method determine the length of the string. It returns count of total number of characters.
 
